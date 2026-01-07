@@ -12,8 +12,6 @@ Welcome to the **Mintbes Arcade**, a premium Web3 gaming showcase for the Harmon
 2.  **Rock Paper Scissors**: On-chain PvP logic.
 3.  **Green Candle**: Crypto-themed Snake game.
 
-## 🚀 How to Deploy on GitHub Pages
-
 ## 🔗 Live Demo
 [https://Mintbes.github.io/Mintbes-Arcade/](https://Mintbes.github.io/Mintbes-Arcade/)
 
