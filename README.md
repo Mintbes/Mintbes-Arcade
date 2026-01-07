@@ -17,10 +17,10 @@ Welcome to the **Mintbes Arcade**, a premium Web3 gaming showcase for the Harmon
 1.  Upload these files to your GitHub repository.
 2.  Go to **Settings** > **Pages**.
 3.  Select `main` branch as Source and save.
-4.  Your gallery will be live at `https://your-username.github.io/repo-name/`.
+4.  Your gallery will be live at `https://Mintbes.github.io/Mintbes-Arcade/`.
 
 ## 🔗 Live Demo
-*(Add your deployment link here after publishing)*
+[https://Mintbes.github.io/Mintbes-Arcade/](https://Mintbes.github.io/Mintbes-Arcade/)
 
 ---
 *Created for Mintbes Validator - Building on Harmony Protocol 💙*
